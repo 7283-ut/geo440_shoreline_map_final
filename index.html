@@ -450,12 +450,8 @@
 				});
 			}
             // Collapsed/Expanded at Start to apply new height
-            setTimeout(function() {
-                toggleLayerControl.click();
-            }, 10);
-            setTimeout(function() {
-                toggleLayerControl.click();
-            }, 10);
+            controlLayersElement.classList.remove('leaflet-control-layers-expanded');
+			isLayersListExpanded = false;
             // Collapsed touch/small screen
             var isSmallScreen = window.innerWidth < 650;
             if (isSmallScreen) {
