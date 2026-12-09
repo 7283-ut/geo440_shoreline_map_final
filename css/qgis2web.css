@@ -200,14 +200,10 @@
 
 
 /* POPUP TITLE */
-.leaflet-popup-content h3 {
+.leaflet-popup-content table tr:first-child td {
     font-family: Georgia, serif !important;
     font-size: 22px !important;
     font-weight: bold !important;
-    color: #333333 !important;
-    line-height: 1.3;
-    margin-top: 0;
-    margin-bottom: 12px;
 }
 
 
