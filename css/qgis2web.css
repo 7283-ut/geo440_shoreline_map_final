@@ -201,6 +201,7 @@
 
 /* POPUP TITLE - FIRST TABLE ROW */
 .leaflet-popup-content table tr:first-child td[colspan="2"] {
+	font-family: Arial !important;
     font-size: 22px !important;
     font-weight: bold !important;
     color: #333333 !important;
