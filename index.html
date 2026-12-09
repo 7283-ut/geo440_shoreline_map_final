@@ -222,10 +222,24 @@
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
+
 			layer.bindPopup(content, { maxHeight: 400 });
+			
+			layer.on('popupopen', function(e) {
+			    var popup = e.popup;
+			
+			    addClassToPopupIfMedia(content, popup);
+			
+			    var images = popup.getElement().querySelectorAll('img');
+			
+			    images.forEach(function(img) {
+			        if (!img.complete) {
+			            img.addEventListener('load', function() {
+			                popup.update();
+			            }, { once: true });
+			        }
+			    });
+			});
         }
 
         function style_CityofZurichBorder_3_0() {
